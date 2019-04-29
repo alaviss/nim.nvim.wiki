@@ -6,5 +6,5 @@ Please see the [project README.md][0] for installation instructions.
 * [Plug mappings][2]
 
 [0]: ../blob/master/readme.md
-[1]: https://github.com/gradha/nim.nvim/wiki/Basic-go-to-definition-usage
-[2]: https://github.com/gradha/nim.nvim/wiki/Plug-mappings
+[1]: Basic-go-to-definition-usage
+[2]: Plug-mappings
